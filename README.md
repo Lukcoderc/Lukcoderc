@@ -1,10 +1,3 @@
-<h1 align="center">Hi, ich bin Lukas 👋</h1>
-
-<p align="center">
-  Schüler an der <b>HTL Braunau</b> (Informationstechnologie) aus Österreich 🇦🇹<br/>
-  Ich baue gerne Dinge, die man anfassen oder ausprobieren kann – von Hardware bis Web.
-</p>
-
 ---
 
 ### 🚀 Projekte
@@ -12,7 +5,6 @@
 | Projekt | Worum geht's? |
 | --- | --- |
 | [**SKI-TAG**](https://github.com/Lukcoderc/SKI-TAG) | Ein Chip, der dein Skierlebnis sicherer macht. |
-| [**stilmittel-slots**](https://github.com/Lukcoderc/stilmittel-slots) | Ein Lernspiel für Stilmittel – Deutsch lernen im Slot-Machine-Stil. |
 
 ---
 

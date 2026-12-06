@@ -1,5 +1,3 @@
----
-
 ### 🚀 Projekte
 
 | Projekt | Worum geht's? |

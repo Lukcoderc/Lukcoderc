@@ -21,7 +21,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Lukcoderc&show_icons=true&theme=tokyonight&title_color=5080c3&icon_color=5080c3&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Lukcoderc&show_icons=true&theme=tokyonight&title_color=5080c3&icon_color=5080c3&hide_border=true&bg_color=00000000&count_private=true&custom_title=GitHub%20Stats" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Lukcoderc&layout=compact&theme=tokyonight&title_color=5080c3&icon_color=5080c3&hide_border=true&bg_color=00000000&langs_count=8" alt="Top Languages" />
 </p>
 

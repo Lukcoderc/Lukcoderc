@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=5080c3&height=160&text=Lukcoderc&fontColor=ffffff" alt="Banner" />
+</p>
+
 ### 🚀 Projekte
 
 | Projekt | Worum geht's? |
@@ -8,12 +12,9 @@
 
 ### 🛠️ Tech
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,cs,js,html,bash,git" alt="C++, C#, JavaScript, HTML, Shell, Git" />
+</p>
 
 ---
 
@@ -25,5 +26,25 @@
 </p>
 
 <p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lukcoderc&theme=tokyonight" alt="Repos pro Sprache" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Lukcoderc&theme=tokyonight&utcOffset=1" alt="Aktivste Uhrzeiten" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Lukcoderc&theme=dark&hide_border=true&background=00000000" alt="GitHub Streak" />
+</p>
+
+---
+
+### 📈 Aktivität
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Lukcoderc/Lukcoderc/output/activity-graph.svg" alt="Activity Graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lukcoderc/Lukcoderc/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/Lukcoderc/Lukcoderc/output/snake.svg" alt="Snake frisst die Contributions" />
+  </picture>
 </p>

@@ -26,11 +26,6 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lukcoderc&theme=tokyonight" alt="Repos pro Sprache" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Lukcoderc&theme=tokyonight&utcOffset=1" alt="Aktivste Uhrzeiten" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Lukcoderc&theme=dark&hide_border=true&background=00000000" alt="GitHub Streak" />
 </p>
 

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#5080c3">
+<style>.l{stroke-dasharray:3000;stroke-dashoffset:3000;animation:d 2.5s ease forwards}@keyframes d{to{stroke-dashoffset:0}}</style>
+<text x="450" y="28" text-anchor="middle" font-size="18" font-weight="600">Aktivität der letzten 31 Tage</text>
+<line x1="55" x2="880" y1="255" y2="255" stroke="#5080c3" stroke-opacity=".18"/>
+<text x="45" y="259" text-anchor="end">0</text>
+<line x1="55" x2="880" y1="205" y2="205" stroke="#5080c3" stroke-opacity=".18"/>
+<text x="45" y="209" text-anchor="end">10</text>
+<line x1="55" x2="880" y1="155" y2="155" stroke="#5080c3" stroke-opacity=".18"/>
+<text x="45" y="159" text-anchor="end">20</text>
+<line x1="55" x2="880" y1="105" y2="105" stroke="#5080c3" stroke-opacity=".18"/>
+<text x="45" y="109" text-anchor="end">30</text>
+<line x1="55" x2="880" y1="55" y2="55" stroke="#5080c3" stroke-opacity=".18"/>
+<text x="45" y="59" text-anchor="end">40</text>
+<text x="55" y="275" text-anchor="middle">12</text>
+<text x="82.5" y="275" text-anchor="middle">13</text>
+<text x="110" y="275" text-anchor="middle">14</text>
+<text x="137.5" y="275" text-anchor="middle">15</text>
+<text x="165" y="275" text-anchor="middle">16</text>
+<text x="192.5" y="275" text-anchor="middle">17</text>
+<text x="220" y="275" text-anchor="middle">18</text>
+<text x="247.5" y="275" text-anchor="middle">19</text>
+<text x="275" y="275" text-anchor="middle">20</text>
+<text x="302.5" y="275" text-anchor="middle">21</text>
+<text x="330" y="275" text-anchor="middle">22</text>
+<text x="357.5" y="275" text-anchor="middle">23</text>
+<text x="385" y="275" text-anchor="middle">24</text>
+<text x="412.5" y="275" text-anchor="middle">25</text>
+<text x="440" y="275" text-anchor="middle">26</text>
+<text x="467.5" y="275" text-anchor="middle">27</text>
+<text x="495" y="275" text-anchor="middle">28</text>
+<text x="522.5" y="275" text-anchor="middle">29</text>
+<text x="550" y="275" text-anchor="middle">30</text>
+<text x="577.5" y="275" text-anchor="middle">1</text>
+<text x="605" y="275" text-anchor="middle">2</text>
+<text x="632.5" y="275" text-anchor="middle">3</text>
+<text x="660" y="275" text-anchor="middle">4</text>
+<text x="687.5" y="275" text-anchor="middle">5</text>
+<text x="715" y="275" text-anchor="middle">6</text>
+<text x="742.5" y="275" text-anchor="middle">7</text>
+<text x="770" y="275" text-anchor="middle">8</text>
+<text x="797.5" y="275" text-anchor="middle">9</text>
+<text x="825" y="275" text-anchor="middle">10</text>
+<text x="852.5" y="275" text-anchor="middle">11</text>
+<text x="880" y="275" text-anchor="middle">12</text>
+<path d="M55,245 C68.75,245 68.75,250 82.5,250 C96.25,250 96.25,250 110,250 C123.75,250 123.75,255 137.5,255 C151.25,255 151.25,255 165,255 C178.75,255 178.75,255 192.5,255 C206.25,255 206.25,255 220,255 C233.75,255 233.75,255 247.5,255 C261.25,255 261.25,255 275,255 C288.75,255 288.75,255 302.5,255 C316.25,255 316.25,235 330,235 C343.75,235 343.75,245 357.5,245 C371.25,245 371.25,245 385,245 C398.75,245 398.75,255 412.5,255 C426.25,255 426.25,255 440,255 C453.75,255 453.75,255 467.5,255 C481.25,255 481.25,255 495,255 C508.75,255 508.75,255 522.5,255 C536.25,255 536.25,60 550,60 C563.75,60 563.75,255 577.5,255 C591.25,255 591.25,255 605,255 C618.75,255 618.75,215 632.5,215 C646.25,215 646.25,240 660,240 C673.75,240 673.75,210 687.5,210 C701.25,210 701.25,185 715,185 C728.75,185 728.75,220 742.5,220 C756.25,220 756.25,250 770,250 C783.75,250 783.75,225 797.5,225 C811.25,225 811.25,250 825,250 C838.75,250 838.75,215 852.5,215 C866.25,215 866.25,255 880,255 L880,255 L55,255 Z" fill="#5080c3" fill-opacity=".2"/>
+<path class="l" d="M55,245 C68.75,245 68.75,250 82.5,250 C96.25,250 96.25,250 110,250 C123.75,250 123.75,255 137.5,255 C151.25,255 151.25,255 165,255 C178.75,255 178.75,255 192.5,255 C206.25,255 206.25,255 220,255 C233.75,255 233.75,255 247.5,255 C261.25,255 261.25,255 275,255 C288.75,255 288.75,255 302.5,255 C316.25,255 316.25,235 330,235 C343.75,235 343.75,245 357.5,245 C371.25,245 371.25,245 385,245 C398.75,245 398.75,255 412.5,255 C426.25,255 426.25,255 440,255 C453.75,255 453.75,255 467.5,255 C481.25,255 481.25,255 495,255 C508.75,255 508.75,255 522.5,255 C536.25,255 536.25,60 550,60 C563.75,60 563.75,255 577.5,255 C591.25,255 591.25,255 605,255 C618.75,255 618.75,215 632.5,215 C646.25,215 646.25,240 660,240 C673.75,240 673.75,210 687.5,210 C701.25,210 701.25,185 715,185 C728.75,185 728.75,220 742.5,220 C756.25,220 756.25,250 770,250 C783.75,250 783.75,225 797.5,225 C811.25,225 811.25,250 825,250 C838.75,250 838.75,215 852.5,215 C866.25,215 866.25,255 880,255" fill="none" stroke="#5080c3" stroke-width="2.5"/>
+<circle cx="55" cy="245" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-12: 2</title></circle>
+<circle cx="82.5" cy="250" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-13: 1</title></circle>
+<circle cx="110" cy="250" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-14: 1</title></circle>
+<circle cx="137.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-15: 0</title></circle>
+<circle cx="165" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-16: 0</title></circle>
+<circle cx="192.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-17: 0</title></circle>
+<circle cx="220" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-18: 0</title></circle>
+<circle cx="247.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-19: 0</title></circle>
+<circle cx="275" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-20: 0</title></circle>
+<circle cx="302.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-21: 0</title></circle>
+<circle cx="330" cy="235" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-22: 4</title></circle>
+<circle cx="357.5" cy="245" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-23: 2</title></circle>
+<circle cx="385" cy="245" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-24: 2</title></circle>
+<circle cx="412.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-25: 0</title></circle>
+<circle cx="440" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-26: 0</title></circle>
+<circle cx="467.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-27: 0</title></circle>
+<circle cx="495" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-28: 0</title></circle>
+<circle cx="522.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-29: 0</title></circle>
+<circle cx="550" cy="60" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-11-30: 39</title></circle>
+<circle cx="577.5" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-01: 0</title></circle>
+<circle cx="605" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-02: 0</title></circle>
+<circle cx="632.5" cy="215" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-03: 8</title></circle>
+<circle cx="660" cy="240" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-04: 3</title></circle>
+<circle cx="687.5" cy="210" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-05: 9</title></circle>
+<circle cx="715" cy="185" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-06: 14</title></circle>
+<circle cx="742.5" cy="220" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-07: 7</title></circle>
+<circle cx="770" cy="250" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-08: 1</title></circle>
+<circle cx="797.5" cy="225" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-09: 6</title></circle>
+<circle cx="825" cy="250" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-10: 1</title></circle>
+<circle cx="852.5" cy="215" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-11: 8</title></circle>
+<circle cx="880" cy="255" r="3.5" fill="#c9d1d9" stroke="#5080c3"><title>2026-12-12: 0</title></circle>
+</svg>

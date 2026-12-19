@@ -2,12 +2,6 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=5080c3&height=160&text=Lukcoderc&fontColor=ffffff" alt="Banner" />
 </p>
 
-### 🚀 Projekte
-
-| Projekt | Worum geht's? |
-| --- | --- |
-| [**SKI-TAG**](https://github.com/Lukcoderc/SKI-TAG) | Ein Chip, der dein Skierlebnis sicherer macht. |
-
 ---
 
 ### 🛠️ Tech
